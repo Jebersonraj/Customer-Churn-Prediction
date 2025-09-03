@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+.env
+.venv/
+venv/
+*.csv
+models/
+.DS_Store
+digest.txt
