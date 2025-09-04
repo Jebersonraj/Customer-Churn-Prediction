@@ -329,7 +329,7 @@ elif mode == "Batch Predict":
             st.error(f"An error occurred while processing the file: {e}")
 
 elif mode == "What-if Simulator":
-    st.header("🤔 What-If Simulator")
+    st.header(" What-If Simulator")
     st.markdown("Select a customer and tweak their features to see how it impacts their churn probability.")
 
     if "customerID" not in df.columns:
